@@ -13,7 +13,7 @@ from collections import defaultdict
 # ============================================================
 
 PASTA_RESULTADOS = Path(
-    "/home/ricelli/Documentos/Doutorado/"
+    "/home/.../"
     "resultados_experimentos_qwen_oecs"
 )
 
